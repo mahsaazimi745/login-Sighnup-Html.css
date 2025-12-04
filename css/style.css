@@ -1,0 +1,111 @@
+#fist_page{
+    background-image: url('../source/1628589993746\ 3.gif');
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+
+}
+
+#loging_page{
+background-image:url('../source/tiny-people-chatting-with-chatbot-on-laptop-ai-robot-assistant-online-customer-support-chat-bot-virtual-assistant-via-messaging-information-engineering-artificial-intelligence-and-faq-concept-vector.jpg') ;
+background-repeat: no-repeat;
+background-size: cover;
+
+}
+
+#signup_page{
+background-image: url('../source/devops-concept-in-flat-design-vector.jpg');
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+.loging_form{
+    text-align: center;
+    width: 400px;
+    height: 300px;
+  
+    
+    background: rgba( 255, 255, 255, 0.1 );
+    box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+    backdrop-filter: blur( 1.5px );
+    -webkit-backdrop-filter: blur( 1.5px );
+    border-radius: 10px;
+  
+border: 5px solid rgb(6, 20, 97);
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+padding: 10px;
+
+
+      width: 18%;
+            padding: 50px;
+       border-radius: 10px;
+       label {
+        color:black;
+        font-weight: bold;
+        font-size: larger;
+       font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        width: 130px;
+        font-size-adjust: inherit;
+       }
+  
+    input{
+        width: 100%;
+        padding: 5px 5px;
+        margin: auto;
+        box-sizing: inherit;
+        box-shadow:3px  blue;
+        -moz-box-flex: initial;
+        border-radius: 10px;
+
+        
+    }
+      
+      
+}
+.signup{
+    text-align: center;
+    width: 400px;
+    height: 300px;
+  
+    background: rgba( 255, 255, 255, 0.15 );
+box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+backdrop-filter: blur( 3px );
+-webkit-backdrop-filter: blur( 3px );
+border-radius: 10px;
+  
+border: 5px solid rgb(6, 20, 97);
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+padding: 10px;
+
+
+
+width: 18%;
+padding: 50px;
+border-radius: 10px;
+label {
+color:black;
+font-weight: bold;
+font-size: larger;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+width: 130px;
+font-size-adjust: inherit;
+
+input{
+width: 100%;
+padding: 5px 5px;
+margin: auto;
+box-sizing: inherit;
+box-shadow:3px  blue;
+-moz-box-flex: initial;
+
+}
+
+
+
+}
